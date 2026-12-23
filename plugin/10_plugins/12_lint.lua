@@ -5,7 +5,7 @@ vim.pack.add({
 -- Linter configuration
 require("lint").linters_by_ft = {
   lua = { "selene" },
-  markdown = { "markdown-lint" },
+  markdown = { "markdownlint" },
 }
 
 vim.api.nvim_create_autocmd("BufWritePost", {
