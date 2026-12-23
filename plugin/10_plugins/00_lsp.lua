@@ -12,6 +12,7 @@ vim.lsp.enable("lua_ls") -- lua-language-server
 vim.lsp.enable("astro") -- astro-language-server
 vim.lsp.enable("cssls") -- css-lsp
 vim.lsp.enable("tailwindcss") -- tailwind-language-server
+vim.lsp.enable("vtsls") -- vtsls
 
 -- Python
 vim.lsp.enable("ty") -- ty
